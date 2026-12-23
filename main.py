@@ -13,8 +13,8 @@ import os
 # as a verdict on how well all that mashing worked.
 LINE = (
     "I stopped between 7 and 8 because Gary mashes my Close Door "
-    "button 14 times a trip, so consider this my ding: we're sitting "
-    "here admiring how well it works."
+    "button 14 times every trip, so consider this my ding: we're "
+    "admiring how well it works."
 )
 
 
